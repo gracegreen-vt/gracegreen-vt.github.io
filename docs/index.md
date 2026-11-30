@@ -5,10 +5,12 @@ The existing official [Canvas documentation](https://community.instructure.com/e
 
 This user guide cuts through the excess. It skips basics (submitting assignments, checking grades, opening modules) and focuses on the settings and shortcuts that make Canvas more readable, easier to plan with, and faster to navigate.
 
-:::info
+!!! info
 **Note:**
 Your institution controls which features are turned on. If a button or setting in this guide doesn't appear for you, it may be disabled for your school's Canvas account.
-:::
+!!!
+
+
 
 ---
 
