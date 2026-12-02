@@ -1,0 +1,779 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://gracegreen-vt.github.io/site/dashboard/">
+      
+      
+        <link rel="prev" href="../accessibility/">
+      
+      
+        <link rel="next" href="../courses/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Dashboard Features - Power Canvas</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#switching-between-card-view-and-list-view" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Power Canvas" class="md-header__button md-logo" aria-label="Power Canvas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Power Canvas
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Dashboard Features
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Power Canvas" class="md-nav__button md-logo" aria-label="Power Canvas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Power Canvas
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../accessibility/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard Features
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#switching-between-card-view-and-list-view" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Switching Between Card View and List View
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#editing-course-cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing Course Cards
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Editing Course Cards">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#nickname-a-course" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nickname a Course
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change-a-course-color" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change a Course Color
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#move-a-course-card" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Move a Course Card
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#show-a-color-overlay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Show a Color Overlay
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-custom-to-dos-from-the-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating Custom To Dos from the Dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../courses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Courses Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../calandar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Calandar Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../inbox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inbox Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../history/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    History
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#switching-between-card-view-and-list-view" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Switching Between Card View and List View
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#editing-course-cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing Course Cards
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Editing Course Cards">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#nickname-a-course" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nickname a Course
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change-a-course-color" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change a Course Color
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#move-a-course-card" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Move a Course Card
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#show-a-color-overlay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Show a Color Overlay
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-custom-to-dos-from-the-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating Custom To Dos from the Dashboard
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Dashboard Features</h1>
+
+<p><a id="views"></a></p>
+<h2 id="switching-between-card-view-and-list-view">Switching Between Card View and List View</h2>
+<p>The Dashboard can display your courses in more than one layout. <strong>Card View</strong> shows a tile for each course; <strong>List View</strong> shows a single, date-sorted agenda of everything due across all of your courses.</p>
+<ol>
+<li>In the sidebar, click <strong>Dashboard</strong>.</li>
+<li>At the top right of the Dashboard, click the <strong>Options</strong> icon (three vertical dots). <img alt="Screenshot of the Canvas Dashboard with a red box and red arrow pointing to the Dashboard settings icon in the top right of the screen. The Dashboard View popup is visible, showing the possible view options." src="https://hackmd.io/_uploads/B1gPrHIhMg.png" /></li>
+<li>Select a view:<ul>
+<li><strong>Card View</strong> — one card per course. Best for jumping into a specific course.</li>
+<li><strong>List View</strong> — a scrolling agenda of assignments, quizzes, discussions, and to dos, grouped by date. Best for seeing what's due this week.</li>
+<li><strong>Recent Activity</strong> — a feed of recent announcements, discussions, and grading activity.</li>
+</ul>
+</li>
+</ol>
+<p>Canvas remembers your choice the next time you log in.</p>
+<p><a id="cards"></a></p>
+<h2 id="editing-course-cards">Editing Course Cards</h2>
+<p>In Card View, every course card can be renamed, recolored, and rearranged. These changes are only visible to you — your instructor and classmates still see the original course.</p>
+<p>All three options start in the same place: the <strong>Options</strong> icon (three vertical dots) in the top right corner of a course card.</p>
+<p><img alt="Screenshot of the Canvas Dashboard showing the card options. The options popup points to the card its editing." src="https://hackmd.io/_uploads/rkFqZBUhMg.png" /></p>
+<p><a id="card-nick"></a></p>
+<h3 id="nickname-a-course">Nickname a Course</h3>
+<p>Course names generated by the registrar can be long and complicated (e.g., <em>Site 3 Chem 1045 Fall 2024</em>). A nickname replaces it with something readable.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Before Nicknamed</th>
+<th style="text-align: center;">After Nicknamed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><img alt="Screenshot of a Canvas Dashboard card before being nicknamed. Reads: &quot;Intro GUI Programming/Graphics&quot;." src="https://hackmd.io/_uploads/BkzsprL2fx.png" /></td>
+<td style="text-align: center;"><img alt="Screenshot of a Canvas Dashboard card after being nicknamed. Reads: &quot;GUI&quot;." src="https://hackmd.io/_uploads/Hyy6pSUhfe.png" /></td>
+</tr>
+</tbody>
+</table>
+<p>To Nickname a course:
+1. Click the card's <strong>Options</strong> icon.
+2. In the <strong>Nickname</strong> field, type a new name (up to 59 characters).
+3. Click <strong>Apply</strong>.</p>
+<p>Nicknames appear on the Dashboard, in the course navigation menu, and in notification emails. To see the original course name, hover over the nickname.</p>
+<p>To remove a nickname, delete the text in the <strong>Nickname</strong> field and click <strong>Apply</strong>.</p>
+<p><a id="card-color"></a></p>
+<h3 id="change-a-course-color">Change a Course Color</h3>
+<ol>
+<li>Click the card's <strong>Options</strong> icon.</li>
+<li>Click one of the color swatches, or type any color's hex code into the <strong>Hex Code</strong> field.</li>
+<li>Click <strong>Apply</strong>.</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>Note</strong>:
+Course colors sync with the Calendar. If you color-code your courses here, your assignments in the <a href="#events">Calendar</a> will match.</p>
+</div>
+<p><a id="card-move"></a></p>
+<h3 id="move-a-course-card">Move a Course Card</h3>
+<ol>
+<li>Click the card's <strong>Options</strong> icon.</li>
+<li>Click the <strong>Move</strong> tab.</li>
+<li>Choose where the card should go — to the top, before or after a specific card, or to the bottom.</li>
+</ol>
+<p>You can also <strong>click and drag</strong> a card directly to a new spot on the Dashboard.</p>
+<p>To remove a card from the Dashboard entirely, click <strong>Unfavorite</strong> in the <strong>Move</strong> tab. This option only appears if you've previously favorited courses.</p>
+<p><a id="card-overlay"></a></p>
+<h3 id="show-a-color-overlay">Show a Color Overlay</h3>
+<p>If your instructor added a course image, the card color may be hidden behind it. To tint all image cards with their course colors, click the Dashboard's <strong>Options</strong> icon and select <strong>Color Overlay</strong>.</p>
+<p><a id="todo"></a></p>
+<h2 id="creating-custom-to-dos-from-the-dashboard">Creating Custom To Dos from the Dashboard</h2>
+<p>Canvas automatically lists your assignments, but you can also add your own tasks (studying for an exam, meeting with a group, emailing a professor) so everything lives in one list.</p>
+<ol>
+<li>Switch the Dashboard to <a href="#views">List View</a>.</li>
+<li>At the top of the page, click the <strong>+</strong> (<strong>Add</strong>) to add a <strong>To Do</strong>. <img alt="Screenshot of Canvas Dashboard in List View. A red box and red arrow point out the + (add) icon in the top right of the screen." src="https://hackmd.io/_uploads/HyJEoSU2zx.png" /></li>
+<li>In the sidebar that opens, fill in the fields:<ul>
+<li><strong>Title</strong>: the name of your task.</li>
+<li><strong>Date</strong> and <strong>Time</strong>: when you want to finish it. Time defaults to 11:59 PM.</li>
+<li><strong>Course</strong>: optional. Attach the task to a course, or leave it as a general To Do.</li>
+<li><strong>Details</strong>: any notes for yourself.</li>
+</ul>
+</li>
+<li>Click <strong>Save</strong>. <img alt="Screenshot of Canvas Dashboard with the Custom To Do popup." src="https://hackmd.io/_uploads/rkTqoSL2fl.png" /></li>
+</ol>
+<p>Your To Do appears in the List View agenda with your profile picture next to it, so you can tell it apart from instructor-assigned work. It also appears in the <strong>To Do</strong> sidebar in Card View.</p>
+<p>To edit or delete a To Do, click it, then click the <strong>Edit</strong> icon. Make your changes and click <strong>Save</strong>, or click <strong>Delete</strong>.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>Note:</strong>
+Tasks attached to a course show up alongside that course's assignments. Tasks without a course show up at the bottom of that day's list.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
