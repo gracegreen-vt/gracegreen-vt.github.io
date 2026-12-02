@@ -1,6 +1,15 @@
-site_name: User guide title
+site_name: Power Canvas
 site_url: https://gracegreen-vt.github.io/site
 theme:
   name: material
+nav:
+  - "Home": index.html
+  - "Accessibility Settings": accessibility.md
+  - "Dashboard Features": dashboard.md
+  - "Courses Features": courses.md
+  - "Calandar Features": calandar.md
+  - "Inbox Features": inbox.md
+  - "History": history.md 
 markdown_extensions:
   - admonition
+  - tables
