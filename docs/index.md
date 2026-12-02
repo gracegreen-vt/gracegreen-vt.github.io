@@ -5,43 +5,41 @@ The existing official [Canvas documentation](https://community.instructure.com/e
 
 This user guide cuts through the excess. It skips basics (submitting assignments, checking grades, opening modules) and focuses on the settings and shortcuts that make Canvas more readable, easier to plan with, and faster to navigate.
 
-!!! info
-**Note:**
-Your institution controls which features are turned on. If a button or setting in this guide doesn't appear for you, it may be disabled for your school's Canvas account.
-!!!
-
+!!! info  
+    **Note:**
+    Your institution controls which features are turned on. If a button or setting in this guide doesn't appear for you, it may be disabled for your school's Canvas account.
 
 
 ---
 
 
-:::info
-## Table of Contents
-- [Canvas Features to Improve Your Workflow](#canvas-features-to-improve-your-workflow)
-  - [Table of Contents](#table-of-contents)
-  - [Before You Start: The Sidebar](#before-you-start-the-sidebar)
-  - [Toggling Accessibility Settings](#toggling-accessibility-settings)
-    - [Quick Toggles (Account Menu)](#quick-toggles-account-menu)
-    - [More Options (Feature Options)](#more-options-feature-options)
-  - [Switching Between Card View and List View](#switching-between-card-view-and-list-view)
-  - [Editing Course Cards](#editing-course-cards)
-    - [Nickname a Course](#nickname-a-course)
-    - [Change a Course Color](#change-a-course-color)
-    - [Move a Course Card](#move-a-course-card)
-    - [Show a Color Overlay](#show-a-color-overlay)
-  - [Creating Custom To Dos from the Dashboard](#creating-custom-to-dos-from-the-dashboard)
-  - [Adding Custom Events to the Calendar](#adding-custom-events-to-the-calendar)
-    - [Add an Event](#add-an-event)
-    - [Add a To Do from the Calendar](#add-a-to-do-from-the-calendar)
-    - [Show or Hide Course Calendars](#show-or-hide-course-calendars)
-  - [All Courses](#all-courses)
-    - [Favorite](#favorite)
-    - [Past Enrollments](#past-enrollments)
-  - [Sending Mail Through Canvas Inbox](#sending-mail-through-canvas-inbox)
-    - [Send a Message](#send-a-message)
-    - [Find Messages Faster](#find-messages-faster)
-  - [Navigating with Recent History](#navigating-with-recent-history)
-- [Quick Links](#quick-links)
+!!! info
+    ## Table of Contents
+    - [Canvas Features to Improve Your Workflow](#canvas-features-to-improve-your-workflow)
+      - [Table of Contents](#table-of-contents)
+      - [Before You Start: The Sidebar](#before-you-start-the-sidebar)
+      - [Toggling Accessibility Settings](#toggling-accessibility-settings)
+        - [Quick Toggles (Account Menu)](#quick-toggles-account-menu)
+        - [More Options (Feature Options)](#more-options-feature-options)
+      - [Switching Between Card View and List View](#switching-between-card-view-and-list-view)
+      - [Editing Course Cards](#editing-course-cards)
+        - [Nickname a Course](#nickname-a-course)
+        - [Change a Course Color](#change-a-course-color)
+        - [Move a Course Card](#move-a-course-card)
+        - [Show a Color Overlay](#show-a-color-overlay)
+      - [Creating Custom To Dos from the Dashboard](#creating-custom-to-dos-from-the-dashboard)
+      - [Adding Custom Events to the Calendar](#adding-custom-events-to-the-calendar)
+        - [Add an Event](#add-an-event)
+        - [Add a To Do from the Calendar](#add-a-to-do-from-the-calendar)
+        - [Show or Hide Course Calendars](#show-or-hide-course-calendars)
+      - [All Courses](#all-courses)
+        - [Favorite](#favorite)
+        - [Past Enrollments](#past-enrollments)
+      - [Sending Mail Through Canvas Inbox](#sending-mail-through-canvas-inbox)
+        - [Send a Message](#send-a-message)
+        - [Find Messages Faster](#find-messages-faster)
+      - [Navigating with Recent History](#navigating-with-recent-history)
+    - [Quick Links](#quick-links)
 
 
 <a id="bys"></a>
@@ -50,10 +48,9 @@ Your institution controls which features are turned on. If a button or setting i
 <!-- Finished -->
 Every feature in this guide starts from the sidebar (Canvas calls it *Global Navigation*) along the left side of the screen. Hover over an icon to see its label.
 
-:::info
-**Note**:
-If you don't see the sidebar, your screen may not be wide enough. To show the sidebar, click on the hamburger menu (<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>) on the top left of your screen.
-:::
+!!! info
+    **Note**:
+    If you don't see the sidebar, your screen may not be wide enough. To show the sidebar, click on the hamburger menu (<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>) on the top left of your screen.
 
 | Button | Icon Description | Used In |
 |--|--|--|
@@ -63,10 +60,9 @@ If you don't see the sidebar, your screen may not be wide enough. To show the si
 | Inbox | File Tray | [Canvas Inbox](#inbox) |
 | History | Clock | [Recent History](#history) |
 
-:::info
-**Note:**
-The Canvas logo at the top left of the screen is also a button that routes to the Dashboard.
-:::
+!!! info
+    **Note:**
+    The Canvas logo at the top left of the screen is also a button that routes to the Dashboard.
 
 
 <a id="ada"></a>
@@ -84,10 +80,9 @@ The two most common options can be switched on and off in one click.
     - **Use a Dyslexia Friendly Font** — switches the Canvas interface to the OpenDyslexic font. ![Screenshot of the Canvas Dashboard with Dyslexia Friendly Font enabled.](https://hackmd.io/_uploads/HJMtmrI2Mg.png)
 3. Click a toggle to turn it on. **Refresh the browser page** to see the change.
 
-:::info
-**Note**:
-High Contrast UI hides institutional branding, so your school's logo and colors won't display while it's on.
-:::
+!!! info
+    **Note**:
+    High Contrast UI hides institutional branding, so your school's logo and colors won't display while it's on.
 
 
 <a id="ada-more"></a>
@@ -155,10 +150,9 @@ To remove a nickname, delete the text in the **Nickname** field and click **Appl
 2. Click one of the color swatches, or type any color's hex code into the **Hex Code** field.
 3. Click **Apply**.
 
-:::info
-**Note**:
-Course colors sync with the Calendar. If you color-code your courses here, your assignments in the [Calendar](#events) will match.
-:::
+!!! info
+    **Note**:
+    Course colors sync with the Calendar. If you color-code your courses here, your assignments in the [Calendar](#events) will match.
 
 <a id="card-move"></a>
 ### Move a Course Card
@@ -193,10 +187,9 @@ Your To Do appears in the List View agenda with your profile picture next to it,
 
 To edit or delete a To Do, click it, then click the **Edit** icon. Make your changes and click **Save**, or click **Delete**.
 
-:::info
-**Note:**
-Tasks attached to a course show up alongside that course's assignments. Tasks without a course show up at the bottom of that day's list.
-:::
+!!! info
+    **Note:**
+    Tasks attached to a course show up alongside that course's assignments. Tasks without a course show up at the bottom of that day's list.
 
 
 <a id="events"></a>
@@ -239,10 +232,9 @@ The Calendar sidebar lists every course and group calendar. By default, only the
 - To hide or show a course's items, click the checkbox next to its name. Hidden calendars appear as faded text.
 - To change a course's color, hover over the course name, click the **Options** icon next to it, and choose a new color. This also changes the color of its [course card](#cards).
 
-:::info
-**Note:**
-Undated items at the bottom of the sidebar lists assignments and events that don't have a date yet. It's worth checking now and then.
-:::
+!!! info
+    **Note:**
+    Undated items at the bottom of the sidebar lists assignments and events that don't have a date yet. It's worth checking now and then.
 
 <a id="courses"></a>
 ## All Courses
@@ -257,10 +249,9 @@ On the **All Courses** page, the **Favorite** indicates whether a course is favo
 
 Favorite courses will appear on your Dashboard, Courses list, and Calendar (if [Course Calendar](#event-show) is toggled on). 
 
-:::warning
-**Warning**:
-If you unfavorite a course under **Past Enrollments**, you cannot favorite it again.
-:::
+!!! warning
+    **Warning**:
+    If you unfavorite a course under **Past Enrollments**, you cannot favorite it again.
 
 ![Screenshot of the Canvas All Courses page with a red box outlining the Favorite column on the far left.](https://hackmd.io/_uploads/HyczN1Thfx.png)
 
@@ -271,10 +262,9 @@ You can view past courses and all of their content from the **All Courses** page
 1. **Scroll down** until you reach the **Past Enrollments** heading. 
 2. **Click** on a course's title to access it.
 
-:::warning
-**Warning**: 
-If you unfavorite a course under **Past Enrollments**, you cannot favorite it again.
-:::
+!!! warning
+    **Warning**: 
+    If you unfavorite a course under **Past Enrollments**, you cannot favorite it again.
 
 <a id="inbox"></a>
 ## Sending Mail Through Canvas Inbox
@@ -291,15 +281,13 @@ Canvas Inbox lets you message instructors, TAs, and classmates without looking u
 6. *(Optional)* Click the **Attach** (paperclip) icon to add a file, or the **Media** icon to record or upload audio or video.
 7. Click **Send**.
 
-:::warning
-**Warning**:
-When messaging more than one person, check the **Send an individual message to each recipient** box if you *don't* want everyone to see each other's replies. Otherwise, it sends as a group conversation.
-:::
+!!! warning
+    **Warning**:
+    When messaging more than one person, check the **Send an individual message to each recipient** box if you *don't* want everyone to see each other's replies. Otherwise, it sends as a group conversation.
 
-:::info
-**Note**:
-You can't message users in a course after it has concluded.
-:::
+!!! info
+    **Note**:
+    You can't message users in a course after it has concluded.
 
 <a id="inbox-find"></a>
 ### Find Messages Faster
@@ -313,10 +301,9 @@ You can't message users in a course after it has concluded.
     Type a name to find every conversation with that person. ![Screenshot of Canvas Inbox page with the user filter highlighted in the Search dropdown.](https://hackmd.io/_uploads/ByyPKFkpGe.png)
 
 
-:::info
-**Note**:
-Right-click the **Inbox** link in the sidebar and open it in a new tab to keep your messages handy while you work elsewhere in Canvas.
-:::
+!!! info
+    **Note**:
+    Right-click the **Inbox** link in the sidebar and open it in a new tab to keep your messages handy while you work elsewhere in Canvas.
 
 
 <a id="history"></a>
@@ -330,10 +317,9 @@ The **History** button keeps a running list of the course pages you've recently 
 
 **Recent History** holds up to three weeks of course page views.
 
-:::info
-**Note**: 
-History is especially useful when you remember *reading* something — a rubric, an announcement, an assignment prompt — but not which course or module it was in.
-:::
+!!! info
+    **Note**: 
+    History is especially useful when you remember *reading* something — a rubric, an announcement, an assignment prompt — but not which course or module it was in.
 
 ---
 
