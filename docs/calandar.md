@@ -1,9 +1,7 @@
-<a id="events"></a>
 ## Adding Custom Events to the Calendar
 
 The Calendar shows your course deadlines automatically, but it also has a personal calendar where you can add club meetings, shifts, office hours, and anything else.
 
-<a id="event-add"></a>
 ### Add an Event
 
 1. In the sidebar, click **Calendar**.
@@ -19,10 +17,9 @@ The Calendar shows your course deadlines automatically, but it also has a person
 
 To add a longer description or links, click **More Options** before submitting.
 
-<a id="event-todo"></a>
 ### Add a To Do from the Calendar
 
-The Calendar can also create the same To Do's described in [Creating Custom To Dos](#todo).
+The Calendar can also create the same To Do's described in [Creating Custom To Dos](dashboard.md#creating-custom-to-dos-from-the-dashboard).
 
 1. Click the **+** (**Add**) button.
 2. Select the **To Do** tab.
@@ -30,13 +27,11 @@ The Calendar can also create the same To Do's described in [Creating Custom To D
 4. Click **Submit**. ![Screenshot of the Edit Event popup. A red arrow points to My To Do button.](https://hackmd.io/_uploads/r1zCCMMTfx.png)
 
 
-
-<a id="event-show"></a>
 ### Show or Hide Course Calendars
 The Calendar sidebar lists every course and group calendar. By default, only the first 10 are shown.
 
 - To hide or show a course's items, click the checkbox next to its name. Hidden calendars appear as faded text.
-- To change a course's color, hover over the course name, click the **Options** icon next to it, and choose a new color. This also changes the color of its [course card](#cards).
+- To change a course's color, hover over the course name, click the **Options** icon next to it, and choose a new color. This also changes the color of its [course card](dashboard.md#change-a-course-color).
 
 !!! info
     **Note:**

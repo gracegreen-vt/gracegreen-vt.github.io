@@ -1,9 +1,7 @@
-<a id="inbox"></a>
 ## Sending Mail Through Canvas Inbox
 
 Canvas Inbox lets you message instructors, TAs, and classmates without looking up anyone's email address. Messages are tied to a course, so your instructor knows exactly which class you're writing about.
 
-<a id="inbox-send"></a>
 ### Send a Message
 1. In the sidebar, click **Inbox**.
 2. Click the **Compose** icon (pencil and paper) at the top of the page. ![Screenshot of the Canvas Inbox page. A red arrow points out the "Compose" icon in the top right of the screen.](https://hackmd.io/_uploads/Syh5rgthMx.png)
@@ -21,7 +19,6 @@ Canvas Inbox lets you message instructors, TAs, and classmates without looking u
     **Note**:
     You can't message users in a course after it has concluded.
 
-<a id="inbox-find"></a>
 ### Find Messages Faster
 - **Filter by course**: 
     Use the course drop-down at the top of the Inbox to see only one class. ![Screenshot of Canvas Inbox page with the course filter dropdown open.](https://hackmd.io/_uploads/r1Dp_Yy6Mx.png)

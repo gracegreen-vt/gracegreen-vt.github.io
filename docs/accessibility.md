@@ -1,9 +1,7 @@
-<a id="ada"></a>
 ## Toggling Accessibility Settings
 
 Canvas has built-in display options that change how the entire interface looks — not just one page. They're tucked inside the *Account* menu, so most students never see them.
 
-<a id="ada-quick"></a>
 ### Quick Toggles (Account Menu)
 The two most common options can be switched on and off in one click.
 
@@ -18,7 +16,6 @@ The two most common options can be switched on and off in one click.
     High Contrast UI hides institutional branding, so your school's logo and colors won't display while it's on.
 
 
-<a id="ada-more"></a>
 ### More Options (Feature Options)
 More accessibility and comfort settings live one level deeper, in your user **Settings**.
 

@@ -1,4 +1,3 @@
-<a id="history"></a>
 ## Navigating with Recent History
 
 The **History** button keeps a running list of the course pages you've recently visited (assignments, pages, discussions, quizzes) so you can jump back without clicking through modules again.

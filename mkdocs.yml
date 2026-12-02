@@ -3,7 +3,7 @@ site_url: https://gracegreen-vt.github.io/site
 theme:
   name: material
 nav:
-  - "Home": index.html
+  - "Home": index.md
   - "Accessibility Settings": accessibility.md
   - "Dashboard Features": dashboard.md
   - "Courses Features": courses.md

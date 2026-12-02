@@ -12,6 +12,8 @@
       
       
       
+        <link rel="next" href="accessibility/">
+      
       
         
       
@@ -191,10 +193,37 @@
       
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="index.html" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
         
   
   
@@ -210,6 +239,37 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start-the-sidebar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before You Start: The Sidebar
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -440,7 +500,6 @@
 Your institution controls which features are turned on. If a button or setting in this guide doesn't appear for you, it may be disabled for your school's Canvas account.</p>
 </div>
 <hr />
-<p><a id="bys"></a></p>
 <h2 id="before-you-start-the-sidebar">Before You Start: The Sidebar</h2>
 <!-- Finished -->
 <p>Every feature in this guide starts from the sidebar (Canvas calls it <em>Global Navigation</em>) along the left side of the screen. Hover over an icon to see its label.</p>
@@ -461,27 +520,27 @@ If you don't see the sidebar, your screen may not be wide enough. To show the si
 <tr>
 <td>Account</td>
 <td>Profile Portrait</td>
-<td><a href="#ada">Accessibility Settings</a></td>
+<td><a href="accessibility/">Accessibility Settings</a></td>
 </tr>
 <tr>
-<td>Dashboard</td>
+<td><a href="dashboard/">Dashboard</a></td>
 <td>Gauge</td>
-<td><a href="#views">Dashboard Views</a>, <a href="#cards">Course Cards</a>, <a href="#todo">To Dos</a></td>
+<td>Dashboard Views, Course Cards, To Dos</td>
 </tr>
 <tr>
+<td><a href="calandar/">Calendar</a></td>
 <td>Calendar</td>
-<td>Calendar</td>
-<td><a href="#events">Custom Events</a></td>
+<td>Custom Events &amp; To Dos</td>
 </tr>
 <tr>
-<td>Inbox</td>
+<td><a href="inbox/">Inbox</a></td>
 <td>File Tray</td>
-<td><a href="#inbox">Canvas Inbox</a></td>
+<td>Canvas Inbox</td>
 </tr>
 <tr>
-<td>History</td>
+<td><a href="history/">History</a></td>
 <td>Clock</td>
-<td><a href="#history">Recent History</a></td>
+<td>Recent History</td>
 </tr>
 </tbody>
 </table>
@@ -491,7 +550,6 @@ If you don't see the sidebar, your screen may not be wide enough. To show the si
 The Canvas logo at the top left of the screen is also a button that routes to the Dashboard.</p>
 </div>
 <hr />
-<p><a id="tldr"></a></p>
 <h1 id="quick-links">Quick Links</h1>
 <p>If you've made it all the way here, and missed one of the topics, you can use the following table for a TL;DR instruction or click the links on the left to return to those sections.</p>
 <table>
@@ -503,43 +561,43 @@ The Canvas logo at the top left of the screen is also a button that routes to th
 </thead>
 <tbody>
 <tr>
-<td><a href="#ada-quick">Make Canvas easier to read</a></td>
+<td><a href="accessibility/#quick-toggles-account-menu">Make Canvas easier to read</a></td>
 <td><strong>Account</strong> → <strong>Use High Contrast UI</strong> / <strong>Use a Dyslexia Friendly Font</strong></td>
 </tr>
 <tr>
-<td><a href="#ada-more">Turn on captions, underlined links, or Immersive Reader</a></td>
+<td><a href="accessibility/#more-options-feature-options">Turn on captions, underlined links, or Immersive Reader</a></td>
 <td><strong>Account</strong> → <strong>Settings</strong> → <strong>Feature Options</strong></td>
 </tr>
 <tr>
-<td><a href="#views">Timeline of everything due across all courses</a></td>
+<td><a href="dashboard/#switching-between-card-view-and-list-view">Timeline of everything due across all courses</a></td>
 <td><strong>Dashboard</strong> → <strong>Options</strong> (⋮) → <strong>List View</strong></td>
 </tr>
 <tr>
-<td><a href="#cards">Rename, recolor, or reorder a course</a></td>
+<td><a href="dashboard/#editing-course-cards">Rename, recolor, or reorder a course</a></td>
 <td><strong>Dashboard</strong> (Card View) → card's <strong>Options</strong> (⋮)</td>
 </tr>
 <tr>
-<td><a href="#todo">Add my own task</a></td>
+<td><a href="dashboard/#creating-custom-to-dos-from-the-dashboard">Add my own task</a></td>
 <td><strong>Dashboard</strong> (List View) → <strong>Add To Do</strong></td>
 </tr>
 <tr>
-<td><a href="#events">Add a personal event</a></td>
+<td><a href="calandar/#add-an-event">Add a personal event</a></td>
 <td><strong>Calendar</strong> → <strong>+</strong> → <strong>Event</strong></td>
 </tr>
 <tr>
-<td><a href="#courses-favorite">Add/Remove a course from my Dashboard</a></td>
+<td><a href="courses/#favorite">Add/Remove a course from my Dashboard</a></td>
 <td><strong>Courses</strong> → <strong>All Courses</strong> → Toggle <strong>Favorite</strong></td>
 </tr>
 <tr>
-<td><a href="#courses-past">Revisit a completed Canvas course</a></td>
+<td><a href="courses/#past-enrollments">Revisit a completed Canvas course</a></td>
 <td><strong>Courses</strong> → <strong>All Courses</strong> → Scroll down to <strong>Past Enrollments</strong></td>
 </tr>
 <tr>
-<td><a href="#inbox">Message my instructor/classmate</a></td>
+<td><a href="inbox/#send-a-message">Message my instructor/classmate</a></td>
 <td><strong>Inbox</strong> → <strong>Compose</strong> → select course → <strong>To</strong></td>
 </tr>
 <tr>
-<td><a href="#history">Find a page I visited earlier</a></td>
+<td><a href="history/">Find a page I visited earlier</a></td>
 <td><strong>History</strong></td>
 </tr>
 </tbody>

@@ -9,10 +9,8 @@ This user guide cuts through the excess. It skips basics (submitting assignments
     **Note:**
     Your institution controls which features are turned on. If a button or setting in this guide doesn't appear for you, it may be disabled for your school's Canvas account.
 
-
 ---
 
-<a id="bys"></a>
 ## Before You Start: The Sidebar
 
 <!-- Finished -->
@@ -24,11 +22,11 @@ Every feature in this guide starts from the sidebar (Canvas calls it *Global Nav
 
 | Button | Icon Description | Used In |
 |--|--|--|
-| Account | Profile Portrait | [Accessibility Settings](#ada) |
-| Dashboard | Gauge | [Dashboard Views](#views), [Course Cards](#cards), [To Dos](#todo) |
-| Calendar | Calendar | [Custom Events](#events) |
-| Inbox | File Tray | [Canvas Inbox](#inbox) |
-| History | Clock | [Recent History](#history) |
+| Account | Profile Portrait | [Accessibility Settings](accessibility.md) |
+| [Dashboard](dashboard.md) | Gauge | Dashboard Views, Course Cards, To Dos |
+| [Calendar](calandar.md) | Calendar | Custom Events & To Dos |
+| [Inbox](inbox.md) | File Tray | Canvas Inbox |
+| [History](history.md) | Clock | Recent History |
 
 !!! info
     **Note:**
@@ -36,20 +34,19 @@ Every feature in this guide starts from the sidebar (Canvas calls it *Global Nav
 
 ---
 
-<a id="tldr"></a>
 # Quick Links
 
 If you've made it all the way here, and missed one of the topics, you can use the following table for a TL;DR instruction or click the links on the left to return to those sections.
 
 | I want to... | Then do... |
 |--|--|
-| [Make Canvas easier to read](#ada-quick) | **Account** → **Use High Contrast UI** / **Use a Dyslexia Friendly Font** |
-| [Turn on captions, underlined links, or Immersive Reader](#ada-more) | **Account** → **Settings** → **Feature Options** |
-| [Timeline of everything due across all courses](#views) | **Dashboard** → **Options** (⋮) → **List View** |
-| [Rename, recolor, or reorder a course](#cards) | **Dashboard** (Card View) → card's **Options** (⋮) |
-| [Add my own task](#todo) | **Dashboard** (List View) → **Add To Do** |
-| [Add a personal event](#events) | **Calendar** → **+** → **Event** |
-| [Add/Remove a course from my Dashboard](#courses-favorite) | **Courses** → **All Courses** → Toggle **Favorite** |
-| [Revisit a completed Canvas course](#courses-past) | **Courses** → **All Courses** → Scroll down to **Past Enrollments** |
-| [Message my instructor/classmate](#inbox) | **Inbox** → **Compose** → select course → **To** |
-| [Find a page I visited earlier](#history) | **History** |
+| [Make Canvas easier to read](accessibility.md#quick-toggles-account-menu) | **Account** → **Use High Contrast UI** / **Use a Dyslexia Friendly Font** |
+| [Turn on captions, underlined links, or Immersive Reader](accessibility.md#more-options-feature-options) | **Account** → **Settings** → **Feature Options** |
+| [Timeline of everything due across all courses](dashboard.md#switching-between-card-view-and-list-view) | **Dashboard** → **Options** (⋮) → **List View** |
+| [Rename, recolor, or reorder a course](dashboard.md#editing-course-cards) | **Dashboard** (Card View) → card's **Options** (⋮) |
+| [Add my own task](dashboard.md#creating-custom-to-dos-from-the-dashboard) | **Dashboard** (List View) → **Add To Do** |
+| [Add a personal event](calandar.md#add-an-event) | **Calendar** → **+** → **Event** |
+| [Add/Remove a course from my Dashboard](courses.md#favorite) | **Courses** → **All Courses** → Toggle **Favorite** |
+| [Revisit a completed Canvas course](courses.md#past-enrollments) | **Courses** → **All Courses** → Scroll down to **Past Enrollments** |
+| [Message my instructor/classmate](inbox.md#send-a-message) | **Inbox** → **Compose** → select course → **To** |
+| [Find a page I visited earlier](history.md) | **History** |
