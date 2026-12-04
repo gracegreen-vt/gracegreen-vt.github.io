@@ -7,7 +7,7 @@ To view all of the courses you have been enrolled in since you were admitted as 
 ### Favorite
 On the **All Courses** page, the **Favorite** indicates whether a course is favorited. A favorite course will have a **yellow star**.
 
-Favorite courses will appear on your Dashboard, Courses list, and Calendar (if [Course Calendar](calandar.md#show-or-hide-course-calendars) is toggled on). 
+Favorite courses will appear on your Dashboard, Courses list, and Calendar (if [Course Calendar](calendar.md#show-or-hide-course-calendars) is toggled on). 
 
 !!! warning
     **Warning**:

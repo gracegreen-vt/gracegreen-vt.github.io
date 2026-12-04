@@ -45,7 +45,7 @@ To remove a nickname, delete the text in the **Nickname** field and click **Appl
 
 !!! info
     **Note**:
-    Course colors sync with the Calendar. If you color-code your courses here, your assignments in the [Calendar](calandar.md) will match.
+    Course colors sync with the Calendar. If you color-code your courses here, your assignments in the [Calendar](calendar.md) will match.
 
 ### Move a Course Card
 1. Click the card's **Options** icon.

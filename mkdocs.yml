@@ -7,7 +7,7 @@ nav:
   - "Accessibility Settings": accessibility.md
   - "Dashboard Features": dashboard.md
   - "Courses Features": courses.md
-  - "Calandar Features": calandar.md
+  - "Calendar Features": calendar.md
   - "Inbox Features": inbox.md
   - "History": history.md 
 markdown_extensions:
