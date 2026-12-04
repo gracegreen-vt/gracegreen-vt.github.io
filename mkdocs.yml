@@ -2,6 +2,8 @@ site_name: Power Canvas
 site_url: https://gracegreen-vt.github.io/site
 theme:
   name: material
+  palette:
+    primary: red
 nav:
   - "Home": index.md
   - "Accessibility Settings": accessibility.md
