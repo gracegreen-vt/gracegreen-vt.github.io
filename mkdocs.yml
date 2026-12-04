@@ -3,7 +3,9 @@ site_url: https://gracegreen-vt.github.io/site
 theme:
   name: material
   palette:
-    primary: red
+    primary: custom
+extra_css:
+  - stylesheets/extra.css
 nav:
   - "Home": index.md
   - "Accessibility Settings": accessibility.md
