@@ -24,7 +24,7 @@ Every feature in this guide starts from the sidebar (Canvas calls it *Global Nav
 |--|--|--|
 | Account | Profile Portrait | [Accessibility Settings](accessibility.md) |
 | [Dashboard](dashboard.md) | Gauge | Dashboard Views, Course Cards, To Dos |
-| [Calendar](calandar.md) | Calendar | Custom Events & To Dos |
+| [Calendar](calendar.md) | Calendar | Custom Events & To Dos |
 | [Inbox](inbox.md) | File Tray | Canvas Inbox |
 | [History](history.md) | Clock | Recent History |
 
@@ -45,7 +45,7 @@ If you've made it all the way here, and missed one of the topics, you can use th
 | [Timeline of everything due across all courses](dashboard.md#switching-between-card-view-and-list-view) | **Dashboard** → **Options** (⋮) → **List View** |
 | [Rename, recolor, or reorder a course](dashboard.md#editing-course-cards) | **Dashboard** (Card View) → card's **Options** (⋮) |
 | [Add my own task](dashboard.md#creating-custom-to-dos-from-the-dashboard) | **Dashboard** (List View) → **Add To Do** |
-| [Add a personal event](calandar.md#add-an-event) | **Calendar** → **+** → **Event** |
+| [Add a personal event](calendar.md#add-an-event) | **Calendar** → **+** → **Event** |
 | [Add/Remove a course from my Dashboard](courses.md#favorite) | **Courses** → **All Courses** → Toggle **Favorite** |
 | [Revisit a completed Canvas course](courses.md#past-enrollments) | **Courses** → **All Courses** → Scroll down to **Past Enrollments** |
 | [Message my instructor/classmate](inbox.md#send-a-message) | **Inbox** → **Compose** → select course → **To** |
