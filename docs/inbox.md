@@ -20,6 +20,7 @@ Canvas Inbox lets you message instructors, TAs, and classmates without looking u
     You can't message users in a course after it has concluded.
 
 ### Find Messages Faster
+
 - **Filter by course**: 
     Use the course drop-down at the top of the Inbox to see only one class. ![Screenshot of Canvas Inbox page with the course filter dropdown open.](https://hackmd.io/_uploads/r1Dp_Yy6Mx.png)
 - **Filter by type**: 

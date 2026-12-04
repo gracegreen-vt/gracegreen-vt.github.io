@@ -11,6 +11,8 @@ The Dashboard can display your courses in more than one layout. **Card View** sh
 
 Canvas remembers your choice the next time you log in.
 
+---
+
 ## Editing Course Cards
 
 In Card View, every course card can be renamed, recolored, and rearranged. These changes are only visible to you — your instructor and classmates still see the original course.
@@ -57,6 +59,7 @@ To remove a card from the Dashboard entirely, click **Unfavorite** in the **Move
 ### Show a Color Overlay
 If your instructor added a course image, the card color may be hidden behind it. To tint all image cards with their course colors, click the Dashboard's **Options** icon and select **Color Overlay**.
 
+---
 
 ## Creating Custom To Dos from the Dashboard
 

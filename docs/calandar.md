@@ -26,7 +26,6 @@ The Calendar can also create the same To Do's described in [Creating Custom To D
 3. Enter a title, date, time, and (optionally) a calendar and details. If you add the To Do item to a specific course calendar, it will adopt that course's color coding.
 4. Click **Submit**. ![Screenshot of the Edit Event popup. A red arrow points to My To Do button.](https://hackmd.io/_uploads/r1zCCMMTfx.png)
 
-
 ### Show or Hide Course Calendars
 The Calendar sidebar lists every course and group calendar. By default, only the first 10 are shown.
 

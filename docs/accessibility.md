@@ -15,6 +15,7 @@ The two most common options can be switched on and off in one click.
     **Note**:
     High Contrast UI hides institutional branding, so your school's logo and colors won't display while it's on.
 
+---
 
 ### More Options (Feature Options)
 More accessibility and comfort settings live one level deeper, in your user **Settings**.
