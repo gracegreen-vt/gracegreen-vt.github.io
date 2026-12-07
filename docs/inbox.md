@@ -4,7 +4,7 @@ Canvas Inbox lets you message instructors, TAs, and classmates without looking u
 
 ### Send a Message
 1. In the sidebar, click **Inbox**.
-2. Click the **Compose** icon (pencil and paper) at the top of the page. ![Screenshot of the Canvas Inbox page. A red arrow points out the "Compose" icon in the top right of the screen.](https://hackmd.io/_uploads/Syh5rgthMx.png)
+2. Click the **Compose** icon (pencil and paper) at the top of the page. ![Screenshot of the Canvas Inbox page. A red arrow points out the "Compose" icon in the top right of the screen.](images/mail-new.png)
 3. In the **Course** drop-down, select the course.
 4. In the **To** field, start typing a name, or click the **Address Book** icon to browse by role (Teachers, Students, Groups, etc.).
 5. Enter a **Subject** and type your message.
@@ -22,13 +22,13 @@ Canvas Inbox lets you message instructors, TAs, and classmates without looking u
 ### Find Messages Faster
 
 - **Filter by course**: 
-    Use the course drop-down at the top of the Inbox to see only one class. ![Screenshot of Canvas Inbox page with the course filter dropdown open.](https://hackmd.io/_uploads/r1Dp_Yy6Mx.png)
+    Use the course drop-down at the top of the Inbox to see only one class. ![Screenshot of Canvas Inbox page with the course filter dropdown open.](images/mail-course.png)
 - **Filter by type**: 
-    Switch between **Inbox**, **Unread**, **Starred**, **Sent**, **Archived**, and **Submission Comments**. *Submission Comments* collects every comment instructors have left on your assignments, across all courses.![Screenshot of Canvas Inbox page with the type filter dropdown open.](https://hackmd.io/_uploads/H1ngtFJpMx.png)
+    Switch between **Inbox**, **Unread**, **Starred**, **Sent**, **Archived**, and **Submission Comments**. *Submission Comments* collects every comment instructors have left on your assignments, across all courses.![Screenshot of Canvas Inbox page with the type filter dropdown open.](images/mail-inbox.png)
 - **Star**: 
-    Hover over a conversation and click the star to flag it for later. ![Screenshot of Canvas Inbox page with a red arrow pointing out the star in the bottom right corner of a message preview.](https://hackmd.io/_uploads/ry7tqY1TMe.png)
+    Hover over a conversation and click the star to flag it for later. ![Screenshot of Canvas Inbox page with a red arrow pointing out the star in the bottom right corner of a message preview.](images/mail-star.png)
 - **Search by user**:
-    Type a name to find every conversation with that person. ![Screenshot of Canvas Inbox page with the user filter highlighted in the Search dropdown.](https://hackmd.io/_uploads/ByyPKFkpGe.png)
+    Type a name to find every conversation with that person. ![Screenshot of Canvas Inbox page with the user filter highlighted in the Search dropdown.](images/mail-user.png)
 
 
 !!! info

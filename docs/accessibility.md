@@ -5,10 +5,10 @@ Canvas has built-in display options that change how the entire interface looks �
 ### Quick Toggles (Account Menu)
 The two most common options can be switched on and off in one click.
 
-1. In the sidebar, click **Account**. ![Screenshot of the Canvas Dashboard with red arrows pointing to the Account quick link on the left sidebar and Accessibility Settings within the Account tab. The Accessibility Settings are surrounded by a red box](https://hackmd.io/_uploads/BkDymS82zl.png)
+1. In the sidebar, click **Account**. ![Screenshot of the Canvas Dashboard with red arrows pointing to the Account quick link on the left sidebar and Accessibility Settings within the Account tab. The Accessibility Settings are surrounded by a red box](images/ada-1.png)
 2. Near the bottom of the menu that expands, find the toggles:
-    - **Use High Contrast UI** — increases the contrast of text, buttons, and other interface elements so they're easier to distinguish. ![Screenshot of the Cavas Dashboard with High Contrast UI enabled.](https://hackmd.io/_uploads/Hy8mVr83Gx.png)
-    - **Use a Dyslexia Friendly Font** — switches the Canvas interface to the OpenDyslexic font. ![Screenshot of the Canvas Dashboard with Dyslexia Friendly Font enabled.](https://hackmd.io/_uploads/HJMtmrI2Mg.png)
+    - **Use High Contrast UI** — increases the contrast of text, buttons, and other interface elements so they're easier to distinguish. ![Screenshot of the Cavas Dashboard with High Contrast UI enabled.](images/ada-hicontrast.png)
+    - **Use a Dyslexia Friendly Font** — switches the Canvas interface to the OpenDyslexic font. ![Screenshot of the Canvas Dashboard with Dyslexia Friendly Font enabled.](images/ada-dyslexia.png)
 3. Click a toggle to turn it on. **Refresh the browser page** to see the change.
 
 !!! info
