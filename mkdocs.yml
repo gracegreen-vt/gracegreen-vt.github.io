@@ -2,10 +2,25 @@ site_name: Power Canvas
 site_url: https://gracegreen-vt.github.io/site
 theme:
   name: material
+  logo: images/logo.png
+  favicon: images/favicon.png
   palette:
     primary: custom
+  features:
+    - navigation.footer
 extra_css:
   - stylesheets/extra.css
+copyright: Copyright &copy; 2026 Power Canvas
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/gracegreen-vt
+    - icon: fontawesome/brands/github
+      link: https://github.com/intrabloom
+    - icon: fontawesome/brands/github
+      link: https://github.com/brookyb
+  generator:
+    false
 nav:
   - "Home": index.md
   - "Accessibility Settings": accessibility.md
